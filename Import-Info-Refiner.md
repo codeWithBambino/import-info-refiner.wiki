@@ -1,6 +1,9 @@
 ## Project Overview
 This repository implements a Python‑based pipeline that refines shipment manifest data. It processes input CSV manifests through several stages: removing duplicates, mapping SCAC codes, standardizing party names, extracting cities, verifying city data, and extracting HS codes. Many of the steps use an external LLM (Gemma) or Google’s Gemini API. Configuration files define paths and prompt templates, while helper modules provide logging, standardization, and Google Sheet integration.
 
+## Module Owner
+> Bambino A
+
 ## Tech Stack
 - Language: **Python 3**
 - Core Libraries: `pandas`, `tqdm`, `requests`, `numpy`, `spacy`, `gspread`, `oauth2client`
